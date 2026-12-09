@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="Common.API/Common.API.csproj" Id="e6fb8b7c-e31d-462e-85dd-fe474f9b592d" />
+    <Project Path="src/Common.Azure.Consumer/Common.Azure.Consumer.csproj" Id="091b1052-fcd4-4cb2-88e5-6974666cbbf4" />
+    <Project Path="src/Common.Azure.Producer/Common.Azure.Producer.csproj" Id="66fbe88a-1fcf-4f53-95f2-78c1822160a6" />
+    <Project Path="src/Common.Backend/Common.ConsoleApp.csproj" />
+    <Project Path="src/Common.BusinessLogic/Common.BusinessLogic.csproj" Id="58056b13-cbcf-4792-9602-6d6ad37cb790" />
+    <Project Path="src/Common.Domain/Common.Domain.csproj" Id="132a9385-e33a-46f7-ae0c-1e778bf89514" />
+    <Project Path="src/Common.Repository/Common.Repository.csproj" Id="5cf696e0-70f0-461e-8ebd-702fd87db708" />
+  </Folder>
+</Solution>
