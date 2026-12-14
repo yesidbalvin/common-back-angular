@@ -9,7 +9,7 @@ using Microsoft.OpenApi;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-
+builder.AddServiceDefaults();
 builder.Services.AddControllers();
 builder.Services.AddBusinessLogicServices();
 builder.Services.AddRepositoryServices();
@@ -66,7 +66,10 @@ if (app.Environment.IsDevelopment())
     });
 }
 
-app.UseHttpsRedirection();
+if(!app.Environment.IsDevelopment())
+{
+    app.UseHttpsRedirection();
+}
 
 app.UseAuthentication();
 app.UseAuthorization();
@@ -77,4 +80,5 @@ app.MapPost("/api/auth/login", async (IJwtService jwtService) =>
     var token = jwtService.GenerateToken("testuser");
     return Results.Ok(new { Token = token });
 });
+app.MapDefaultEndpoints();
 app.Run();

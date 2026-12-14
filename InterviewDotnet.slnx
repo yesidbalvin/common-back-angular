@@ -1,6 +1,10 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="Common.API/Common.API.csproj" Id="e6fb8b7c-e31d-462e-85dd-fe474f9b592d" />
+    <Project Path="src/Common.Aspire/Common.Aspire.ApiService/Common.Aspire.ApiService.csproj" />
+    <Project Path="src/Common.Aspire/Common.Aspire.AppHost/Common.Aspire.AppHost.csproj" Id="33ae4333-890e-48ad-952a-c8b6bf0d076e" />
+    <Project Path="src/Common.Aspire/Common.Aspire.ServiceDefaults/Common.Aspire.ServiceDefaults.csproj" />
+    <Project Path="src/Common.Aspire/Common.Aspire.Web/Common.Aspire.Web.csproj" />
     <Project Path="src/Common.Azure.Consumer/Common.Azure.Consumer.csproj" Id="091b1052-fcd4-4cb2-88e5-6974666cbbf4" />
     <Project Path="src/Common.Azure.Producer/Common.Azure.Producer.csproj" Id="66fbe88a-1fcf-4f53-95f2-78c1822160a6" />
     <Project Path="src/Common.Backend/Common.ConsoleApp.csproj" />

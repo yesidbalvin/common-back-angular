@@ -1,0 +1,5 @@
+{
+  "appHost": {
+    "path": "Common.Aspire.AppHost/Common.Aspire.AppHost.csproj"
+  }
+}
